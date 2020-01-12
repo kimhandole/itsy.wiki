@@ -18,7 +18,7 @@
 | ----------------- |:---------:| -------------------------------- |
 | `id`              | integer   | not null, primary key            |
 | `title`           | string    | not null, indexed                |
-| `owner_id`        | integer   | null, indexed, foreign_key       |
+| `owner_id`        | integer   | not null, indexed, foreign_key       |
 | `created_at`      | datetime  | not null                         |
 | `updated_at`      | datetime  | not null                         |
 * `owner_id` references `users`
