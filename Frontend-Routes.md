@@ -14,22 +14,23 @@ The following routes, defined in `App`, will render components between `NavBar` 
     * `SessionForm`
 * `/signup`
     * `SessionForm`
-* `/products`
+* `/shops`
+    * `ShopsIndex`
+    * `ShopIndexItem`
+* `/shops/:shopId/products`
     * `ProductsIndex`
     * `ProductIndexItem`
-* `/products/new`
+* `/shops/:shopId/products/new`
     * `ProductForm`
-* `/products/:productId`
+* `/shops/:shopId/products/:productId`
     * `ProductShow`
-* `/products/:sellerId`
-    * `ProductShow`
-* `/products/:productId/edit`
+* `/shops/:shopId/products/:productId/edit`
     * `ProductForm`
-* `/products/:productId/review/new`
+* `/shops/:shopId/products/:productId/review/new`
     * `ReviewForm`
-* `/products/:productId/review/:id/edit`
+* `/shops/:shopId/products/:productId/review/:id/edit`
     * `ReviewForm`
-* `/products/:productId/reviews`
+* `/shops/:shopId/products/:productId/reviews`
     * `ReviewIndex`
 * `/carts/new`
     * `CartForm`
