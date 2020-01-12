@@ -32,7 +32,7 @@
 | `title`           | string    | not null, indexed                |
 | `description`     | text      | not null, indexed                |
 | `price`           | decimal   | not null, precision: 15, scale:2 |
-| `shop`            | integer   | not null, indexed, foreign_key   |
+| `shop_id`         | integer   | not null, indexed, foreign_key   |
 | `cart_id`         | integer   | null, indexed, foreign_key       |
 | `picture_url`     | string    | null                             |
 | `category_id`     | integer   | not null, indexed                |
