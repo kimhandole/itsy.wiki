@@ -8,17 +8,22 @@
 ### `session`
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
+### `shops`
+* `GET /api/shops` - returns information for all shops
+* `GET /api/shops/:shopId` - returns information for a specific shop
+* `POST /api/shops` - create a shop
+* `PATCH /api/shops/:shopId` - edit a shop
+* `DELETE /api/shops/:shopId` - delete a shop
 ### `products`
-* `GET /api/products` - returns information for all products
-* `GET /api/products/:id` - returns information for a specific product
-* `GET /api/products/:seller_id` - returns information for seller's products
-* `POST /api/products` - create a product
-* `PATCH /api/products/:id` - edit a product
-* `DELETE /api/products/:id` - delete a product
+* `GET /api/shops/:shopId/products` - returns information for all products
+* `GET /api/shops/:shopId/products/:id` - returns information for a specific product
+* `POST /api/shops/:shopId/products` - create a product
+* `PATCH /api/shops/:shopId/products/:id` - edit a product
+* `DELETE /api/shops/:shopId/products/:id` - delete a product
 ### `reviews`
-* `POST /api/:product_id/reviews` - create a review
-* `PATCH /api/:product_id/reviews/:id` - edit a review
-* `DELETE /api/:product_id/reviews/:id` - delete a review
+* `POST /api/shops/:shopId/:product_id/reviews` - create a review
+* `PATCH /api/shops/:shopId/:product_id/reviews/:id` - edit a review
+* `DELETE /api/shops/:shopId/:product_id/reviews/:id` - delete a review
 ### `cart`
 * `GET /api/:user_id/cart` - returns information about the cart for a specific user
 * `PATCH /api/:user_id/cart` - edit information of a cart of a specific user
