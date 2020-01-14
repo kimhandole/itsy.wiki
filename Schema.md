@@ -23,7 +23,7 @@
 | `updated_at`      | datetime  | not null                         |
 * `owner_id` references `users`
 * `index` on `owner_id`
-* associations: has_many :products, `belongs_to :user`
+* associations: `has_many :products`, `belongs_to :user`
 
 ### `products`
 | column name       | data type | details                          |
