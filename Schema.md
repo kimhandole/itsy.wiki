@@ -11,7 +11,7 @@
 | `updated_at`      | datetime  | not null                  |
 * index on `email, unique: true`
 * index on `session_token, unique: true`
-* associations: `has_many :products`, `has_many :reviews`, `has_one :cart`, `has_many :products` through `:cart`
+* associations: `has_many :shops`, `has_one :cart`, `has_many :products` through `:shops`
 
 ### `shops`
 | column name       | data type | details                          |
