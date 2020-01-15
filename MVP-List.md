@@ -1,7 +1,7 @@
 # MVP List
 Itsy, an Etsy clone, is a marketplace for handmade goods.
 
-### 1. New Account creation, login, and guest/demo login (1/6/2020, 2 days)
+### 1. New Account creation, login, and guest/demo login (2 days)
 * Users can sign up, sign in, and log out
 * Users can demo login
 * Users are restricted from using certain features if they are not logged-in (listing a product, posting a comment, etc)
