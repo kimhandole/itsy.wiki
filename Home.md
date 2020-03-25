@@ -1,7 +1,7 @@
 Welcome to the Itsy wiki!
 
 # Itsy Design Documents
-[Itsy Live]()
+[Itsy Live](https://etsycloneitsy.com)
 * [MVP list](https://github.com/kimhandole/itsy/wiki/MVP-List)
 * [Schema](https://github.com/kimhandole/itsy/wiki/Schema)
 * [Sample State](https://github.com/kimhandole/itsy/wiki/Sample-State)
